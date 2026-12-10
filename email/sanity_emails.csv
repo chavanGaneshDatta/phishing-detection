@@ -1,0 +1,7 @@
+text,label
+"Your account has been suspended. Verify your password within 24 hours: http://secure-login.example.xyz",phishing
+"Urgent: unusual sign-in detected. Confirm your bank details now or lose access to your funds.",phishing
+"Dear customer, your PayPal account is limited. Click here to update your billing information.",phishing
+"Hi team, attached are the meeting notes from Tuesday's project sync. Please review before Friday.",legitimate
+"Lunch on Friday? Let me know which place works for you.",legitimate
+"The quarterly report draft is ready for review. Comments welcome by end of week.",legitimate
